@@ -27,19 +27,19 @@ This project addresses this gap by introducing **Career Trajectory Intelligence*
 
 <div align="center">
   <h3>1. Workforce Overview & Career Clustering</h3>
-  <img src="picture1.png" alt="Page 1: Workforce Overview" width="800"/>
+  <img src="Picture1.png" alt="Page 1: Workforce Overview" width="800"/>
   <br><br>
 
   <h3>2. Promotion Gap & Stagnation Monitor</h3>
-  <img src="picture2.png" alt="Page 2: Promotion Gap Monitor" width="800"/>
+  <img src="Picture2.png" alt="Page 2: Promotion Gap Monitor" width="800"/>
   <br><br>
 
   <h3>3. Proactive Retention Opportunities</h3>
-  <img src="picture3.png" alt="Page 3: Retention Opportunities" width="800"/>
+  <img src="Picture3.png" alt="Page 3: Retention Opportunities" width="800"/>
   <br><br>
 
   <h3>4. Managerial Continuity & Impact</h3>
-  <img src="picture4.png" alt="Page 4: Managerial Insight" width="800"/>
+  <img src="Picture4.png" alt="Page 4: Managerial Insight" width="800"/>
 </div>
 
 ---
