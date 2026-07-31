@@ -15,6 +15,10 @@
 
 ---
 
+## 🌐 Live Dashboard
+Explore the interactive data application here:  
+👉 **[Career Progression & Promotion Gap Analysis](https://paloaltoanalyticsappdashboard-5jugo6wwnxgx6ukjhgpqjt.streamlit.app/)**
+
 ## 🎯 Project Overview
 
 Many employees leave an organization not because of immediate dissatisfaction, but due to long gaps between promotions, role stagnation, and weak managerial continuity. Traditional attrition models predict *who* might leave, but fail to explain the structural career issues driving that decision. 
