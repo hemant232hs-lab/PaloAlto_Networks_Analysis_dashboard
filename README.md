@@ -1,106 +1,100 @@
+# Career Progression & Promotion Gap Analysis — Palo Alto Networks
 
-<h1 align="center">🚀 Career Progression & Promotion Gap Analysis</h1>
-<h3 align="center">Proactive Workforce Intelligence for Palo Alto Networks</h3>
+**Retention optimization through career trajectory intelligence.**
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-</div>
+Traditional attrition models predict *who* might leave. This project explains *why* employees may eventually disengage — by uncovering promotion gaps, role stagnation, and manager-continuity signals across the workforce, before disengagement becomes visible in conventional attrition data.
 
-<br>
+Built as a data analytics internship project for **Unified Mentor**, by **Hemant Sharma**.
 
-> **"Moving from predictive attrition modeling to proactive career trajectory optimization."**  
-> *Author:* **Hemant Sharma** | *Institution:* **Unified Mentor**
+🔗 **Live dashboard app:** [https://paloaltoanalyticsappdashboard-5jugo6wwnxgx6ukjhgpqjt.streamlit.app/]
 
 ---
 
-## 🌐 Live Dashboard
-Explore the interactive data application here:  
-👉 **[Career Progression & Promotion Gap Analysis](https://paloaltoanalyticsappdashboard-5jugo6wwnxgx6ukjhgpqjt.streamlit.app/)**
+## 📊 Dashboard Preview
+
+**Career Path Clustering** — five K-Means segments covering the full workforce, with tenure vs. promotion-recency benchmarking.
+
+![Career Path Clustering Dashboard](Picture1.png)
+
+**Promotion Gap Monitor** — high-gap employee identification by department and job role, with a live threshold slider.
+
+![Promotion Gap Monitor](Picture2.png)
+
+**Retention Opportunity Panel** — engaged-but-stagnating employees, distinct from conventional attrition risks, with suggested actions.
+
+![Retention Opportunity Panel](Picture3.png)
+
+**Managerial Insight Dashboard** — manager tenure vs. career growth gap, and team-level stability signals.
+
+![Managerial Insight Dashboard](Picture4.png)
+
+*The live, interactive version of this dashboard — built in Streamlit with filterable clusters, departments, and a promotion-gap threshold slider — is hosted separately. See the link at the top of this README.*
 
 ---
 
-## 🎯 Project Overview
+## 🎯 Problem Statement
 
-Many employees leave an organization not because of immediate dissatisfaction, but due to long gaps between promotions, role stagnation, and weak managerial continuity. Traditional attrition models predict *who* might leave, but fail to explain the structural career issues driving that decision. 
+Palo Alto Networks lacked a data-driven view of career progression patterns, a systematic way to identify employees experiencing promotion stagnation, and an early signal of retention opportunity that surfaces *before* disengagement. Without this, retention actions were generic rather than tailored to an individual's actual career condition.
 
-This project addresses this gap by introducing **Career Trajectory Intelligence**. By focusing on engineered career metrics, machine learning clustering, and proactive retention KPIs, this analysis helps Palo Alto Networks identify employees who are not yet disengaged but show clear signals of career stagnation.
-
----
-
-## 📊 Power BI Dashboard Pages
-
-<div align="center">
-  <h3>1. Workforce Overview & Career Clustering</h3>
-  <img src="Picture1.png" alt="Page 1: Workforce Overview" width="800"/>
-  <br><br>
-
-  <h3>2. Promotion Gap & Stagnation Monitor</h3>
-  <img src="Picture2.png" alt="Page 2: Promotion Gap Monitor" width="800"/>
-  <br><br>
-
-  <h3>3. Proactive Retention Opportunities</h3>
-  <img src="Picture3.png" alt="Page 3: Retention Opportunities" width="800"/>
-  <br><br>
-
-  <h3>4. Managerial Continuity & Impact</h3>
-  <img src="Picture4.png" alt="Page 4: Managerial Insight" width="800"/>
-</div>
+This project addresses that gap with a **career trajectory intelligence framework**: employees are segmented by how their career is actually moving — not just whether they're at risk of leaving.
 
 ---
 
-## 🧠 Data Science Methodology
+## 🧩 What the analysis covers
 
-<details>
-  <summary><b>1. Feature Engineering</b> (Click to Expand)</summary>
-  
-  Transformed baseline tenure variables into dynamic velocity metrics:
-  *   **Promotion Gap Ratio:** `YearsSinceLastPromotion / YearsAtCompany`
-  *   **Role Stagnation Index:** `YearsInCurrentRole / YearsAtCompany`
-  *   **Training Intensity Score:** `TrainingTimesLastYear / YearsAtCompany`
-  *   **Manager Stability Indicator:** `YearsWithCurrManager / YearsAtCompany`
-</details>
-
-<details>
-  <summary><b>2. Unsupervised Learning (K-Means Clustering)</b> (Click to Expand)</summary>
-  
-  Segmented the workforce into 5 behavioral typologies based on progression data:
-  1.  **Fast-Track Performer:** Low tenure, extremely low promotion gap.
-  2.  **Stable Long-Term Contributor:** Long tenure, consistent promotions, high managerial stability.
-  3.  **Early-Career Explorer:** Minimal tenure, near-zero promotion gap.
-  4.  **Promotion-Stalled (Early Stage):** High gap ratio relative to short tenure.
-  5.  **High-Risk Stagnation Profile:** Long-tenured employees with deep engagement decay.
-</details>
-
-<details>
-  <summary><b>3. Proactive KPIs & Retention Index</b> (Click to Expand)</summary>
-  
-  Created a custom index filtering out already departed employees to focus purely on salvageable talent. Employees were categorized into **High, Medium, and Low Opportunity** based on a synthesis of their structural stagnation and ongoing engagement scores.
-</details>
+| Module | Purpose |
+|---|---|
+| **Career Path Clustering** | Segments all 1,470 employees into 5 trajectory types (Fast-Track Performer, Stable Long-Term Contributor, Early-Career Explorer, Promotion-Stalled, High-Risk Stagnation) via K-Means |
+| **Promotion Gap Monitor** | Flags Low / Medium / High promotion-gap risk by department and role |
+| **Retention Opportunity Panel** | Identifies engaged-but-stagnating active employees (514 flagged as High Opportunity) with suggested interventions |
+| **Managerial Insight** | Surfaces manager-continuity risk — the strongest single correlate of attrition found in this dataset (24.9% attrition under frequent manager change vs. 10.8–14.4% elsewhere) |
 
 ---
 
-## 💻 Dashboard Modules
+## 🔍 Key findings
 
-The Power BI Dashboard features four interactive modules designed for HR stakeholders:
+- **5 career clusters** identified, from Fast-Track Performers (35% of workforce) to High-Risk Stagnation Profiles (15%)
+- **Manager stability**, not promotion timing alone, is the stronger correlate of attrition (correlation of only +0.032 between promotion gap ratio and attrition, vs. a clear split across manager-stability categories)
+- **514 active employees (41.7%)** identified as high-priority retention opportunities — engaged, but structurally stagnating
+- **49.4% of the workforce** flagged with a high training need relative to tenure
 
-1.  🍩 **Career Path Clustering:** Macro-level view of workforce distribution and career patterns.
-2.  📈 **Promotion Gap Monitor:** Localized drilling into department and role-level stagnation insights with adjustable threshold sliders.
-3.  🎯 **Retention Opportunity Panel:** A tactical, actionable interface identifying specific individuals requiring intervention, paired with algorithmically suggested actions (e.g., *Enroll in training + promotion review*).
-4.  👥 **Managerial Insight:** Leadership metrics regarding team-level stagnation signals correlated with manager tenure.
-
----
-
-## 🛠️ Tech Stack
-
-*   **Data Processing & Engineering:** Python, Pandas, NumPy
-*   **Machine Learning:** Scikit-Learn (StandardScaler, KMeans)
-*   **Business Intelligence:** Microsoft Power BI (DAX, Power Query)
+Full methodology, statistical results, and discussion are documented in the research paper included in this repository.
 
 ---
 
+## 📁 Repository contents
 
-<div align="center">
-  <i>Built with data-driven passion by Hemant Sharma for the Unified Mentor x Palo Alto Networks Career Intelligence Project.</i>
-</div>
+| File | Description |
+|---|---|
+| `Career Progression & Promotion Gap Analysis.pbix` | Project brief / problem statement document defining scope, KPIs, and deliverables |
+| `PaloAlto_Career_Analytics_Data_File.xlsx` | Cleaned and feature-engineered dataset (1,470 rows × 43 columns) used to build the dashboard |
+| `PaloAlto_Research_Paper_Final.pdf` | Full research paper — methodology, results, discussion, and recommendations |
+| `Picture1.png` – `Picture4.png` | Dashboard screenshots (Career Clustering, Promotion Gap Monitor, Retention Opportunity, Managerial Insight) |
+| `README.md` | This file |
+
+---
+
+## 🛠️ Tech stack
+
+- **Python** — pandas, numpy, scikit-learn (K-Means clustering, StandardScaler)
+- **Streamlit + Plotly** — interactive live dashboard (hosted separately — see link above)
+- **Power BI** — enterprise dashboard build (DAX measures, Power Query cleaning, 4-page report)
+- **Excel / openpyxl** — data preparation and export
+
+---
+
+## 📈 Data pipeline (summary)
+
+1. **Clean** — 1,470 rows, 31 native HR fields; 0 duplicates, 0 missing values confirmed; nothing dropped.
+2. **Engineer** — 4 tenure-relative ratios: Promotion Gap Ratio, Role Stagnation Index, Training Intensity Score, Manager Stability Indicator.
+3. **Cluster** — K-Means (k=5) on standardized career features → `CareerCluster`.
+4. **Score** — rule-based Promotion Gap Score, Retention Opportunity Index, Training Need Indicator, Manager Stability Impact.
+5. **Deploy** — Power BI-ready `.xlsx` export and a companion Streamlit app for live exploration.
+
+---
+
+## 👤 Author
+
+**Hemant Sharma**
+Data Analytics Intern — **Unified Mentor**
+July 2026
